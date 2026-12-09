@@ -1,0 +1,16 @@
+case_id,description,s1,s2,s3,expected,tolerance
+DET-001,pre-flight,0,0,0,0,0
+DET-002,no fault,100,100,100,100,0
+DET-003,no fault max,600,600,600,600,0
+DET-004,single fault 20,80,100,100,100,0
+DET-005,single fault 40,60,100,100,100,0
+DET-006,dual fault 20,80,80,100,80,0
+DET-007,dual fault 40,60,60,100,60,0
+DET-008,stuck climb,100,150,150,150,0
+DET-009,tie,100,100,90,100,0
+DET-010,combo a,100,200,300,200,0
+DET-011,combo b,300,100,200,200,0
+DET-012,combo c,200,300,100,200,0
+DET-013,combo d,100,300,200,200,0
+DET-014,combo e,200,100,300,200,0
+DET-015,combo f,300,200,100,200,0
