@@ -1,6 +1,6 @@
 #include "voter_det.h"
 
-float voter_det (float p1, float p2, float p3){
+float vd_calcAS (float p1, float p2, float p3){
  if (p1 > p2){
     float tmp = p1; p1 = p2; p2 = tmp;
  }
