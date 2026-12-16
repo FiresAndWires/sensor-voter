@@ -4,7 +4,8 @@ import os
 import pathlib
 import pytest
 
-LIB_PATH = os.environ.get("VOTER_LIB", os.path.expanduser("~/build/sensor-voter/libvoter.dylib"))
+REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
+LIB_PATH = os.environ.get("VOTER_LIB", str(REPO_ROOT / "build" / "libvoter.dylib"))
 
 @pytest.fixture(scope="module")
 def voter():
