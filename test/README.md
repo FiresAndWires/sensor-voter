@@ -14,17 +14,17 @@ Expected values come from the specification (middle of the three inputs), not fr
 
 From the repo root:
 
-1. python3 -m venv ~/venvs/sensor-voter
-2. source ~/venvs/sensor-voter/bin/activate
+1. python3 -m venv .venv
+2. source .venv/bin/activate
 3. pip install -r test/requirements.txt
 4. bash test/build.sh
 5. pytest test/ -v
-6. pytest test/ --html="$HOME/build/sensor-voter/report.html" --self-contained-html
+6. pytest test/ --html=build/report.html --self-contained-html
 
 ## Files
 
 - shim.cpp: extern "C" wrapper so ctypes can find the function
-- build.sh: builds libvoter.dylib into ~/build/sensor-voter
+- build.sh: builds libvoter.dylib into build/
 - voter_det_cases.csv: test table
 - test_voter_det.py: parametrized tests
 - requirements.txt: pinned Python packages
